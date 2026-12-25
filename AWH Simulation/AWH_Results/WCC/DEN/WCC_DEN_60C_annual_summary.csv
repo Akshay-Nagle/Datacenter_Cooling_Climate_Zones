@@ -1,0 +1,2 @@
+system,city,scenario,T_target_C,cycle_min,recovery_fraction,cop_efficiency_factor,fleet_units_autosized,total_chiller_on_hours,pct_year_chiller_on,wasted_block_hours,pct_chiller_on_hours_wasted,completed_cycles,total_water_L,total_water_L_per_day,total_heat_pump_elec_kWh
+WCC,DEN,60C,60.0,180.0,0.85,0.45,1254554,3574,40.79908675799087,1.0,0.027979854504756575,1191,17948676.848132752,49174.45711817192,4011234.97821787

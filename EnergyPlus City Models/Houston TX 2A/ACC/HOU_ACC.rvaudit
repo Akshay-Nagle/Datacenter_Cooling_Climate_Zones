@@ -1,0 +1,14 @@
+Thu 11/12/2026 11:50:59.93 ReadVars 
+ ReadVarsESO
+ getting all vars from:eplusout.eso
+  number variables requested for output=          74
+ ReadVars Run Time=00hr 00min  2.94sec
+ ReadVarsESO program completed successfully.
+ ReadVarsESO
+ processing:test.mvi
+ input file:eplusout.mtr
+ output file:eplusmtr.csv
+ getting all vars from:eplusout.mtr
+  number variables requested for output=          64
+ ReadVars Run Time=00hr 00min  2.52sec
+ ReadVarsESO program completed successfully.
