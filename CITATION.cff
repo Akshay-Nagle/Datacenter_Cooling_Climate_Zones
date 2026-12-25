@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the associated article and, for direct reuse of code/data, this repository/archive."
-title: "Climate-Adaptive Data Center Cooling Across U.S. Climate Zones: Energy-Water Trade-offs and Waste-Heat-Assisted Atmospheric Water Harvesting - Code and Data"
+title: "Energy-Water Trade-Offs and Waste-Heat-Assisted Atmospheric Water Harvesting in Climate-Adaptive Data Center Cooling Across U.S. Climate Zones - Code and Data"
 authors:
   - family-names: Nagle
     given-names: Akshay
@@ -9,20 +9,18 @@ authors:
   - family-names: Westerhoff
     given-names: Paul
 version: "1.0.0"
-date-released: "2026-08-14"
+date-released: "2026-12-25"
 doi: "10.5281/zenodo.21938851"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.21938851"
-    description: "Zenodo archive of v1.0.0"
+    description: "Zenodo archive"
 repository-code: "https://github.com/Akshay-Nagle/Datacenter_Cooling_Climate_Zones"
-license:
-  - MIT
-  - CC-BY-4.0
-license-note: "Source code (AWH Simulation/AWH_Simulation_Final.py) is MIT; EnergyPlus model and output data files (Energyplus Models/, AWH Simulation/AWH_Output/) are CC-BY-4.0 (see LICENSE-DATA.txt). TMY3 weather files are U.S. government/NREL public-domain data, not subject to either license."
+license: CC-BY-NC-4.0
+license-note: "Author-owned source code (AWH Simulation/AWH_Simulation_All_Systems.py), EnergyPlus models (EnergyPlus City Models/), and simulation outputs (AWH Simulation/AWH_Results/) are licensed under CC BY-NC 4.0 (non-commercial use only; see LICENSE and LICENSE-DATA.txt). TMYx weather files (Weather Files/), manuscript files (Manuscript + SI/), and third-party publications (Research papers/) are excluded from this grant."
 preferred-citation:
   type: article
-  title: "Climate-adaptive data center cooling across U.S. climate zones: energy-water trade-offs and waste-heat-assisted atmospheric water harvesting"
+  title: "Energy-water trade-offs and waste-heat-assisted atmospheric water harvesting in climate-adaptive data center cooling across U.S. climate zones"
   authors:
     - family-names: Nagle
       given-names: Akshay
