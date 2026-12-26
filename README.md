@@ -64,8 +64,7 @@ Data centers are expanding fastest in regions where electricity and water are al
 ├── AWH Simulation/
 │   ├── AWH_Simulation_All_Systems.py        # Full AWH model for ACC, WCC, and Hybrid (60 °C and 80 °C)
 │   └── AWH_Results/                         # Per-city, per-system AWH output CSVs and figures
-├── Manuscript + SI/                         # Manuscript and Supplementary Information files
-└── Research papers/                         # Reference library (excluded from repository licenses)
+└── Manuscript + SI/                         # Manuscript and Supplementary Information files
 ```
 
 ## Software and versions
@@ -99,7 +98,7 @@ This repository is archived on Zenodo at [10.5281/zenodo.21938851](https://doi.o
 - **Source code** (`AWH Simulation/AWH_Simulation_All_Systems.py`): Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0; see `LICENSE`). Commercial use requires prior written permission from the authors.
 - **Author-owned model and output files** (`EnergyPlus City Models/`, `AWH Simulation/AWH_Results/`): Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0; see `LICENSE-DATA.txt`). Commercial use requires prior written permission from the authors.
 - **Weather files** (`Weather Files/`): TMYx weather files obtained from [Climate.OneBuilding.Org](https://climate.onebuilding.org/) (Lawrie and Crawley, 2026); excluded from the repository's CC BY-NC 4.0 grants.
-- **Manuscript and third-party references** (`Manuscript + SI/`, `Research papers/`): excluded from the repository's CC BY-NC 4.0 grants; third-party publications remain subject to their respective publishers' terms.
+- **Manuscript files** (`Manuscript + SI/`): excluded from the repository's CC BY-NC 4.0 grants.
 
 ## Contact
 

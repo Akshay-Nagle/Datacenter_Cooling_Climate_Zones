@@ -7,7 +7,6 @@ It does NOT apply to:
 - Source code (`AWH Simulation/AWH_Simulation_All_Systems.py`), which is covered under the same CC BY-NC 4.0 terms in `LICENSE`.
 - TMYx weather files (`Weather Files/`), which were obtained from Climate.OneBuilding.Org (Lawrie and Crawley, 2026) and remain subject to their original source terms.
 - Manuscript files (`Manuscript + SI/`).
-- Third-party publications (`Research papers/`), which remain subject to their respective copyright holders' terms.
 
 ------------------------------------------------------------------------
 

@@ -17,7 +17,7 @@ identifiers:
     description: "Zenodo archive"
 repository-code: "https://github.com/Akshay-Nagle/Datacenter_Cooling_Climate_Zones"
 license: CC-BY-NC-4.0
-license-note: "Author-owned source code (AWH Simulation/AWH_Simulation_All_Systems.py), EnergyPlus models (EnergyPlus City Models/), and simulation outputs (AWH Simulation/AWH_Results/) are licensed under CC BY-NC 4.0 (non-commercial use only; see LICENSE and LICENSE-DATA.txt). TMYx weather files (Weather Files/), manuscript files (Manuscript + SI/), and third-party publications (Research papers/) are excluded from this grant."
+license-note: "Author-owned source code (AWH Simulation/AWH_Simulation_All_Systems.py), EnergyPlus models (EnergyPlus City Models/), and simulation outputs (AWH Simulation/AWH_Results/) are licensed under CC BY-NC 4.0 (non-commercial use only; see LICENSE and LICENSE-DATA.txt). TMYx weather files (Weather Files/) and manuscript files (Manuscript + SI/) are excluded from this grant."
 preferred-citation:
   type: article
   title: "Energy-water trade-offs and waste-heat-assisted atmospheric water harvesting in climate-adaptive data center cooling across U.S. climate zones"
