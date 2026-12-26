@@ -105,7 +105,7 @@
 #   - Only heat-pump compressor electricity is counted, balance-of-plant = 0
 #     (Shao et al.: fan-free, natural convection). Shao et al.'s resistive-heater
 #     energy figure (11,240 Wh/L, as previously quoted) is deliberately NOT
-#     reused. TO VERIFY against Shao et al. main text before citing the number.
+#     reused.
 #
 # TECHNICAL-POTENTIAL FRAMING (see manuscript Limitations)
 #   - All recovered heat is credited as desorption heat (3,164 kJ/L = 0.88 kWh/L).
@@ -158,7 +158,7 @@ SCENARIOS = {
 RECOVERY_FRACTION = 0.85      # HX capture efficiency; engineering assumption, no AWH-specific measurement (flagged; see header)
 COP_EFFICIENCY_FACTOR = 0.45  # fraction of Carnot COP; Zuhlsdorf et al. (2023), IEA HPT Annex 58 Task 1: Lorenz efficiency 0.35-0.59 for closed-cycle HTHPs
 
-# (D2) ACC desuperheater coupling parameters (full citations in file header; justify in SI S3)
+# (D2) ACC desuperheater coupling parameters
 ACC_SUPERHEAT_FRACTION = 0.15     # base; Lee and Jones (1996): desuperheaters typically capture 10-25% of condenser heat
 ACC_SUPERHEAT_FRACTION_RANGE = (0.10, 0.25)   # sensitivity bounds = typical range in Lee and Jones (1996); water scales linearly with the fraction
 ACC_SOURCE_TEMP_FIXED_C = 43.0    # delivered-water temperature; EPRI (2020) heat-recovery chiller hot water ~105-110 F (41-43 C); conservative analog; SI sensitivity 41/50/60 C
