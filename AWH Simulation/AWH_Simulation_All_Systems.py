@@ -170,15 +170,15 @@ AUTOSIZE_UNITS = True
 SYSTEM_CONFIGS = {
     "Hybrid": {
         "mode": "condenser_water",
-        "input_template": r"D:\Data Center Research\Multiple Cities - Fan ashrae\{label}\Hybrid(IEC+DEC+Chilled water)\{city}_Original Hybrid.csv",
+        "input_template": r"D:\Data Center Research\Multiple Cities\{label}\Hybrid(IEC+DEC+Chilled water)\{city}_Original Hybrid.csv",
     },
     "WCC": {
         "mode": "condenser_water",
-        "input_template": r"D:\Data Center Research\Multiple Cities - Fan ashrae\{label}\Water-Cooled Chillers\{city}_WCC.csv",
+        "input_template": r"D:\Data Center Research\Multiple Cities\{label}\Water-Cooled Chillers\{city}_WCC.csv",
     },
     "ACC": {
         "mode": "desuperheater",
-        "input_template": r"D:\Data Center Research\Multiple Cities - Fan ashrae\{label}\ACC\{city}_ACC.csv",
+        "input_template": r"D:\Data Center Research\Multiple Cities\{label}\ACC\{city}_ACC.csv",
     },
 }
 
